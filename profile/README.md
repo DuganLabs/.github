@@ -21,7 +21,7 @@ Apache-2.0. Components are templates, token sheets and view models you install, 
 
 ### How we build
 
-Everything lives in **[DuganLabs/public](https://github.com/DuganLabs/public)**: one app per site, one set of [standards](https://github.com/DuganLabs/public/tree/main/standards), enforced in CI.
+Everything lives in **[DuganLabs/public](https://github.com/DuganLabs/public)**: one app per site, one set of [standards](https://github.com/DuganLabs/public/tree/main/standards), enforced in CI. Open source under [Apache-2.0](https://github.com/DuganLabs/public/blob/main/LICENSE).
 
 - **One pipeline.** Nx builds only what changed, once. The same artifact goes to staging, then production, on Cloudflare Workers.
 - **Accessible by default.** WCAG 2.2 AA is the bar for every page, in light and dark.
